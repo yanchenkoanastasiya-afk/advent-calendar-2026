@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#12564d" />
+    <meta name="description" content="Каждый день декабря — ещё одно хорошее воспоминание. Адвент-календарь команды продукта Лавки." />
+    <title>Адвент календарь продукта · Лавка</title>
+    <link rel="icon" type="image/svg+xml" href="./assets/ornament-red.svg" />
+    <link rel="preload" href="./assets/fonts/ys-geo-heavy.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="./assets/fonts/ys-text-medium.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="./src/styles.css" />
+    <script type="module" src="./src/app.js"></script>
+  </head>
+  <body>
+    <div class="scenery" aria-hidden="true">
+      <div class="scenery-layout">
+        <img class="scenery-glow" src="./assets/figma/2d5b8.svg" alt="" />
+        <div class="garland">
+          <div class="wire-right"><img src="./assets/figma/c51c2.svg" alt="" /></div>
+          <img class="wire-left" src="./assets/figma/e16d0.svg" alt="" />
+          <div class="bulb bulb-one"><img src="./assets/figma/15c09.svg" alt="" /></div>
+          <div class="bulb bulb-two"><img src="./assets/figma/4c386.svg" alt="" /></div>
+          <div class="bulb bulb-three"><img src="./assets/figma/514c8.svg" alt="" /></div>
+        </div>
+      </div>
+    </div>
+    <main id="calendar" class="calendar">
+      <header class="intro">
+        <img class="brand" src="./assets/logo.svg" alt="Я люблю Лавку" width="195.307" height="39.1188" />
+        <h1>Адвент календарь<br />продукта</h1>
+        <p>Давай вспомним, какие хорошие события<br class="desktop-break" /> происходили в 2026 году</p>
+      </header>
+
+      <section class="advent" aria-label="Адвент-календарь на декабрь 2026 года">
+        <div id="ornament-scroll" class="ornament-scroll" aria-label="Шарики с 1 по 31 декабря. Можно прокручивать по горизонтали.">
+          <div id="ornament-track" class="ornament-track"></div>
+        </div>
+        <nav class="calendar-navigation" aria-label="Прокрутка календаря">
+          <button id="scroll-back" class="icon-button" type="button" aria-label="Предыдущие дни">
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="m12 5-5 5 5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" /></svg>
+          </button>
+          <div class="calendar-caption"><span>У каждого дня — своя история</span><span class="scroll-hint">Листай шарики и открывай воспоминания</span></div>
+          <button id="scroll-forward" class="icon-button" type="button" aria-label="Следующие дни">
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="m8 5 5 5-5 5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" /></svg>
+          </button>
+        </nav>
+        <div class="scroll-progress" aria-hidden="true"><div id="scroll-progress-thumb"></div></div>
+      </section>
+
+      <footer class="calendar-footer"><span>1–31 декабря</span><span class="footer-dot" aria-hidden="true"></span><span>И семь золотых сюрпризов</span></footer>
+    </main>
+
+    <aside id="preview-tools" class="preview-tools" aria-label="Настройки локального предпросмотра" hidden>
+      <span class="preview-indicator" aria-hidden="true"></span>
+      <div class="preview-copy"><span id="preview-label">Открытие по датам</span><small id="preview-description">В полночь по Москве</small></div>
+      <button id="preview-switch" class="preview-switch" role="switch" aria-checked="false" aria-label="Открыть готовые события для предпросмотра" type="button"><span></span></button>
+      <button id="reset-opened" class="preview-reset" aria-label="Сбросить просмотренные дни" title="Сбросить просмотренные дни" type="button">
+        <svg width="17" height="17" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4 8a6 6 0 1 1 .8 6M4 4v4h4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" /></svg>
+      </button>
+    </aside>
+
+    <div id="toast" class="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+
+    <dialog id="event-dialog" class="event-dialog" aria-labelledby="event-title">
+      <div class="event-shell">
+        <div class="event-halo" aria-hidden="true"></div>
+        <article id="event-panel" class="event-panel">
+          <div id="event-decorations" class="event-decorations" aria-hidden="true"></div>
+          <div class="event-topline">
+            <span id="event-date" class="event-date"></span>
+            <div class="event-playback">
+              <button id="pause-media" class="event-utility" type="button" aria-pressed="false" aria-label="Приостановить видео">Пауза</button>
+              <button id="sound-media" class="event-utility" type="button" aria-pressed="false" aria-label="Включить звук видео">Без звука</button>
+            </div>
+          </div>
+          <button id="close-event" class="close-event icon-button" type="button" aria-label="Закрыть событие" autofocus>
+            <svg width="22" height="22" viewBox="0 0 22 22" fill="none" aria-hidden="true"><path d="m6 6 10 10M16 6 6 16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" /></svg>
+          </button>
+          <div id="event-layout" class="event-layout"><h2 id="event-title" class="event-title"></h2><div id="event-media" class="event-media"></div></div>
+          <div id="event-peekers" class="event-peekers" aria-hidden="true"></div>
+          <div class="event-bottomline">
+            <button id="previous-event" class="event-nav" type="button" aria-label="Предыдущее доступное событие"><span aria-hidden="true">←</span><span class="event-nav-text">Предыдущее</span></button>
+            <span id="event-counter" class="event-counter"></span>
+            <button id="next-event" class="event-nav" type="button" aria-label="Следующее доступное событие"><span class="event-nav-text">Следующее</span><span aria-hidden="true">→</span></button>
+          </div>
+        </article>
+      </div>
+    </dialog>
+    <noscript><div class="noscript">Чтобы открывать шарики, включи JavaScript в браузере.</div></noscript>
+  </body>
+</html>
