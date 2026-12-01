@@ -498,6 +498,72 @@ export const eventContent = Object.freeze({
       }
     ]
   },
+  "bonus-07": {
+    "id": "bonus-07",
+    "day": 7,
+    "bonus": true,
+    "title": "Лея и Аня теперь всё знают не только про отзывы, но и про AI-отзывы",
+    "titleBox": {
+      "x": 559,
+      "y": 157,
+      "width": 398,
+      "height": 124
+    },
+    "titleParts": [
+      {
+        "text": "Лея и Аня теперь всё знают не только про отзывы, но и про AI-отзывы",
+        "size": 32
+      }
+    ],
+    "sourceNode": "1257:55062",
+    "media": [
+      {
+        "x": 224,
+        "y": 381.834,
+        "width": 475.611,
+        "height": 476.04,
+        "rotate": -8.687,
+        "radius": 237.80535888671875,
+        "sourceNode": "1257:55878",
+        "alt": "Лея и Аня теперь всё знают не только про отзывы, но и про AI-отзывы — кадр 1",
+        "src": "./assets/events/bonus-07-01.webp",
+        "crop": {
+          "height": 150.81,
+          "width": 100,
+          "top": -24.6,
+          "left": 0.06
+        }
+      },
+      {
+        "x": 884.084,
+        "y": 287,
+        "width": 495.094,
+        "height": 496.205,
+        "rotate": 11.754,
+        "radius": 445.5,
+        "sourceNode": "1257:55881",
+        "alt": "Лея и Аня теперь всё знают не только про отзывы, но и про AI-отзывы — кадр 2",
+        "src": "./assets/events/bonus-07-02.webp",
+        "crop": {
+          "height": 143.34,
+          "width": 100,
+          "top": -12.77,
+          "left": 0
+        }
+      },
+      {
+        "x": 499,
+        "y": 250.718,
+        "width": 418,
+        "height": 789,
+        "rotate": -6.693,
+        "radius": 0,
+        "sourceNode": "1257:55882",
+        "alt": "Лея и Аня теперь всё знают не только про отзывы, но и про AI-отзывы — кадр 3",
+        "src": "./assets/events/bonus-07-03.webp"
+      }
+    ]
+  },
   "day-08": {
     "id": "day-08",
     "day": 8,
@@ -964,16 +1030,16 @@ export const eventContent = Object.freeze({
     "id": "day-14",
     "day": 14,
     "bonus": false,
-    "title": "Лея — покорительница \nПИМа",
+    "title": "Лея и Коля — покорители ПИМа",
     "titleBox": {
       "x": 480,
       "y": 157,
       "width": 553,
-      "height": 62
+      "height": 31
     },
     "titleParts": [
       {
-        "text": "Лея — покорительница \nПИМа",
+        "text": "Лея и Коля — покорители ПИМа",
         "size": 32
       }
     ],
@@ -987,7 +1053,7 @@ export const eventContent = Object.freeze({
         "rotate": 10.759,
         "radius": 20,
         "sourceNode": "1240:37568",
-        "alt": "Лея — покорительница \nПИМа — кадр 1",
+        "alt": "Лея и Коля — покорители ПИМа — кадр 1",
         "src": "./assets/events/day-14-01.webp"
       },
       {
@@ -998,7 +1064,7 @@ export const eventContent = Object.freeze({
         "rotate": 0,
         "radius": 20,
         "sourceNode": "1240:37567",
-        "alt": "Лея — покорительница \nПИМа — кадр 2",
+        "alt": "Лея и Коля — покорители ПИМа — кадр 2",
         "src": "./assets/events/day-14-02.webp"
       },
       {
@@ -1009,7 +1075,7 @@ export const eventContent = Object.freeze({
         "rotate": -12.719,
         "radius": 20,
         "sourceNode": "1240:37566",
-        "alt": "Лея — покорительница \nПИМа — кадр 3",
+        "alt": "Лея и Коля — покорители ПИМа — кадр 3",
         "src": "./assets/events/day-14-03.webp"
       }
     ]
@@ -1132,6 +1198,49 @@ export const eventContent = Object.freeze({
         "video": "./assets/events/day-16-01.mp4",
         "src": "./assets/events/day-16-01-poster.webp",
         "audio": true
+      }
+    ]
+  },
+  "bonus-16": {
+    "id": "bonus-16",
+    "day": 16,
+    "bonus": true,
+    "title": "Фотографии Алексея идеально подходят для заставок на телефон",
+    "titleBox": {
+      "x": 480,
+      "y": 157,
+      "width": 553,
+      "height": 62
+    },
+    "titleParts": [
+      {
+        "text": "Фотографии Алексея идеально подходят для заставок на телефон",
+        "size": 32
+      }
+    ],
+    "sourceNode": "1260:55892",
+    "media": [
+      {
+        "x": 804.465,
+        "y": 300,
+        "width": 267,
+        "height": 580,
+        "rotate": 11.786,
+        "radius": 20,
+        "sourceNode": "1259:55883",
+        "alt": "Фотографии Алексея идеально подходят для заставок на телефон — кадр 1",
+        "src": "./assets/events/bonus-16-01.webp"
+      },
+      {
+        "x": 444.59,
+        "y": 329.138,
+        "width": 268,
+        "height": 580,
+        "rotate": -10.457,
+        "radius": 20,
+        "sourceNode": "1259:55885",
+        "alt": "Фотографии Алексея идеально подходят для заставок на телефон — кадр 2",
+        "src": "./assets/events/bonus-16-02.webp"
       }
     ]
   },
@@ -1356,7 +1465,7 @@ export const eventContent = Object.freeze({
     "id": "day-19",
     "day": 19,
     "bonus": false,
-    "title": "Аня и Леся достроили дома!!\nне один на двоих, у каждой свой",
+    "title": "Яна и Женя — Супер!\nПотому что запустили Супер 2.0",
     "titleBox": {
       "x": 480,
       "y": 157,
@@ -1365,50 +1474,76 @@ export const eventContent = Object.freeze({
     },
     "titleParts": [
       {
-        "text": "Аня и Леся достроили дома!!\nне один на двоих, у каждой свой",
+        "text": "Яна и Женя — Супер!\nПотому что запустили Супер 2.0",
         "size": 32
       }
     ],
     "sourceNode": "1241:41882",
     "media": [
       {
-        "x": 326,
-        "y": 334.432,
-        "width": 400.115,
-        "height": 603.947,
-        "rotate": -8.687,
-        "radius": 20,
-        "sourceNode": "1241:42699",
-        "alt": "Аня и Леся достроили дома!!\nне один на двоих, у каждой свой — кадр 1",
-        "src": "./assets/events/day-19-01.webp"
-      },
-      {
-        "x": 780.383,
-        "y": 293,
-        "width": 408.29,
-        "height": 580.034,
-        "rotate": 5.777,
-        "radius": 20,
-        "sourceNode": "1241:44348",
-        "alt": "Аня и Леся достроили дома!!\nне один на двоих, у каждой свой — кадр 2",
-        "src": "./assets/events/day-19-02.webp"
-      },
-      {
-        "x": 1040,
-        "y": 558,
-        "width": 357,
-        "height": 354,
-        "rotate": 0,
-        "radius": 476,
-        "sourceNode": "1249:53402",
-        "alt": "Аня и Леся достроили дома!!\nне один на двоих, у каждой свой — кадр 3",
-        "src": "./assets/events/day-19-03.webp",
+        "x": 828.719,
+        "y": 235.321,
+        "width": 504,
+        "height": 503,
+        "rotate": 9.649,
+        "radius": 251.5,
+        "sourceNode": "1257:55880",
+        "alt": "Яна и Женя — Супер!\nПотому что запустили Супер 2.0 — кадр 1",
+        "src": "./assets/events/day-19-01.webp",
         "crop": {
-          "height": 134.45,
+          "height": 144.63,
           "width": 100,
-          "top": -15.97,
+          "top": -20.0,
           "left": 0
         }
+      },
+      {
+        "x": 210,
+        "y": 339.876,
+        "width": 487,
+        "height": 487,
+        "rotate": -10.874,
+        "radius": 480,
+        "sourceNode": "1259:55886",
+        "alt": "Яна и Женя — Супер!\nПотому что запустили Супер 2.0 — кадр 2",
+        "src": "./assets/events/day-19-02.webp",
+        "crop": {
+          "height": 133.33,
+          "width": 100,
+          "top": -6.46,
+          "left": 0
+        }
+      },
+      {
+        "x": 629.066,
+        "y": 187,
+        "width": 388.47,
+        "height": 733.26,
+        "rotate": 11.889,
+        "radius": 0,
+        "sourceNode": "1260:55887",
+        "alt": "Яна и Женя — Супер!\nПотому что запустили Супер 2.0 — кадр 3",
+        "src": "./assets/events/day-19-03.webp"
+      }
+    ],
+    "titleParagraphs": [
+      {
+        "runs": [
+          {
+            "text": "Яна и Женя — Супер!",
+            "size": 32
+          }
+        ],
+        "spacing": 14
+      },
+      {
+        "runs": [
+          {
+            "text": "Потому что запустили Супер 2.0",
+            "size": 32
+          }
+        ],
+        "spacing": 14
       }
     ]
   },
@@ -1652,21 +1787,111 @@ export const eventContent = Object.freeze({
     "id": "day-23",
     "day": 23,
     "bonus": false,
-    "title": "Аня — королева коротких отпусков! В этом году она слетала заграницу 6 раз",
+    "title": "Аня — королева коротких отпусков! В этом году она слетала заграницу 7 раз\nвосстанавливалась после конжоиндов",
     "titleBox": {
       "x": 480,
       "y": 157,
       "width": 553,
-      "height": 93
+      "height": 144
     },
     "titleParts": [
       {
-        "text": "Аня — королева коротких отпусков! В этом году она слетала заграницу 6 раз",
+        "text": "Аня — королева коротких отпусков! В этом году она слетала заграницу 7 раз",
         "size": 32
+      },
+      {
+        "text": "восстанавливалась после конжоиндов",
+        "size": 15
       }
     ],
     "sourceNode": "1241:45180",
-    "media": []
+    "media": [
+      {
+        "x": 97,
+        "y": 426.323,
+        "width": 584.475,
+        "height": 390.649,
+        "rotate": -4.546,
+        "radius": 20,
+        "sourceNode": "1261:61635",
+        "alt": "Аня — королева коротких отпусков! В этом году она слетала заграницу 7 раз\nвосстанавливалась после конжоиндов — кадр 1",
+        "src": "./assets/events/day-23-01.webp"
+      },
+      {
+        "x": 766.047,
+        "y": 359,
+        "width": 576.19,
+        "height": 385.111,
+        "rotate": 9.875,
+        "radius": 20,
+        "sourceNode": "1261:61633",
+        "alt": "Аня — королева коротких отпусков! В этом году она слетала заграницу 7 раз\nвосстанавливалась после конжоиндов — кадр 2",
+        "src": "./assets/events/day-23-02.webp"
+      },
+      {
+        "x": 541,
+        "y": 566,
+        "width": 406,
+        "height": 271,
+        "rotate": 0,
+        "radius": 20,
+        "sourceNode": "1261:61634",
+        "alt": "Аня — королева коротких отпусков! В этом году она слетала заграницу 7 раз\nвосстанавливалась после конжоиндов — кадр 3",
+        "src": "./assets/events/day-23-03.webp"
+      }
+    ],
+    "titleParagraphs": [
+      {
+        "runs": [
+          {
+            "text": "Аня — королева коротких отпусков! В этом году она слетала заграницу 7 раз",
+            "size": 32
+          }
+        ],
+        "spacing": 14
+      },
+      {
+        "runs": [
+          {
+            "text": "восстанавливалась после конжоиндов",
+            "size": 15
+          }
+        ],
+        "spacing": 14
+      }
+    ]
+  },
+  "bonus-23": {
+    "id": "bonus-23",
+    "day": 23,
+    "bonus": true,
+    "title": "Саша вернулась из декрета.\nМы скучали",
+    "titleBox": {
+      "x": 480,
+      "y": 157,
+      "width": 553,
+      "height": 62
+    },
+    "titleParts": [
+      {
+        "text": "Саша вернулась из декрета.\nМы скучали",
+        "size": 32
+      }
+    ],
+    "sourceNode": "1260:56710",
+    "media": [
+      {
+        "x": 484,
+        "y": 300,
+        "width": 544,
+        "height": 540,
+        "rotate": 0,
+        "radius": 270,
+        "sourceNode": "1241:47637",
+        "alt": "Саша вернулась из декрета.\nМы скучали — кадр 1",
+        "src": "./assets/events/bonus-23-01.webp"
+      }
+    ]
   },
   "day-24": {
     "id": "day-24",
@@ -1726,7 +1951,7 @@ export const eventContent = Object.freeze({
     "id": "day-25",
     "day": 25,
     "bonus": false,
-    "title": "Саша вернулась из декрета.\nМы скучали",
+    "title": "Чаще всего Грише снился каталог...иногда сжатый",
     "titleBox": {
       "x": 480,
       "y": 157,
@@ -1735,22 +1960,78 @@ export const eventContent = Object.freeze({
     },
     "titleParts": [
       {
-        "text": "Саша вернулась из декрета.\nМы скучали",
+        "text": "Чаще всего Грише снился каталог...иногда сжатый",
         "size": 32
       }
     ],
     "sourceNode": "1241:46820",
     "media": [
       {
-        "x": 484,
-        "y": 288,
-        "width": 544,
-        "height": 540,
+        "x": 526,
+        "y": 274,
+        "width": 460,
+        "height": 462,
         "rotate": 0,
+        "radius": 230,
+        "sourceNode": "1260:57524",
+        "alt": "Чаще всего Грише снился каталог...иногда сжатый — кадр 1",
+        "src": "./assets/events/day-25-01.webp",
+        "crop": {
+          "height": 149.35,
+          "width": 100,
+          "top": -6.93,
+          "left": 0
+        }
+      },
+      {
+        "x": 1024.305,
+        "y": 248,
+        "width": 224,
+        "height": 484,
+        "rotate": 15.127,
         "radius": 20,
-        "sourceNode": "1241:47637",
-        "alt": "Саша вернулась из декрета.\nМы скучали — кадр 1",
-        "src": "./assets/events/day-25-01.webp"
+        "sourceNode": "1261:59171",
+        "alt": "Чаще всего Грише снился каталог...иногда сжатый — кадр 2",
+        "src": "./assets/events/day-25-02.webp"
+      },
+      {
+        "x": 339,
+        "y": 297.079,
+        "width": 225,
+        "height": 490,
+        "rotate": -10.779,
+        "radius": 0,
+        "sourceNode": "1261:59172",
+        "alt": "Чаще всего Грише снился каталог...иногда сжатый — кадр 3",
+        "src": "./assets/events/day-25-03.webp"
+      },
+      {
+        "x": 156,
+        "y": 533.142,
+        "width": 222,
+        "height": 494,
+        "rotate": -34.312,
+        "radius": 0,
+        "sourceNode": "1261:59170",
+        "alt": "Чаще всего Грише снился каталог...иногда сжатый — кадр 4",
+        "src": "./assets/events/day-25-04.webp"
+      },
+      {
+        "x": 1067.891,
+        "y": 458,
+        "width": 199.929,
+        "height": 433.807,
+        "rotate": 29.998,
+        "radius": 20,
+        "sourceNode": "1261:59169",
+        "alt": "Чаще всего Грише снился каталог...иногда сжатый — кадр 5",
+        "src": "./assets/events/day-25-05.webp",
+        "crop": {
+          "height": 108.82,
+          "width": 345.01,
+          "top": -4.97,
+          "left": -120.49
+        }
       }
     ]
   },
@@ -1888,6 +2169,257 @@ export const eventContent = Object.freeze({
         "src": "./assets/events/day-26-decoration-02.webp"
       }
     ]
+  },
+  "day-27": {
+    "id": "day-27",
+    "day": 27,
+    "bonus": false,
+    "title": "Арина всем наливает",
+    "titleBox": {
+      "x": 399,
+      "y": 157,
+      "width": 667,
+      "height": 31
+    },
+    "titleParts": [
+      {
+        "text": "Арина всем наливает",
+        "size": 32
+      }
+    ],
+    "sourceNode": "1261:57529",
+    "media": [
+      {
+        "x": 449,
+        "y": 383,
+        "width": 613,
+        "height": 349,
+        "rotate": 0,
+        "radius": 20,
+        "sourceNode": "1261:58348",
+        "alt": "Арина всем наливает — кадр 1",
+        "src": "./assets/events/day-27-01.webp",
+        "crop": {
+          "height": 395.16,
+          "width": 294.25,
+          "top": -103.23,
+          "left": -98.62
+        }
+      }
+    ]
+  },
+  "day-28": {
+    "id": "day-28",
+    "day": 28,
+    "bonus": false,
+    "title": "Мы узнали с чего начинал самый сильный аналитический котёнок...",
+    "titleBox": {
+      "x": 399,
+      "y": 157,
+      "width": 667,
+      "height": 62
+    },
+    "titleParts": [
+      {
+        "text": "Мы узнали с чего начинал самый сильный аналитический котёнок...",
+        "size": 32
+      }
+    ],
+    "sourceNode": "1261:58353",
+    "media": [
+      {
+        "x": 511,
+        "y": 300,
+        "width": 463,
+        "height": 463,
+        "rotate": 0,
+        "radius": 575,
+        "sourceNode": "1261:61630",
+        "alt": "Мы узнали с чего начинал самый сильный аналитический котёнок... — кадр 1",
+        "src": "./assets/events/day-28-01.webp"
+      }
+    ]
+  },
+  "day-29": {
+    "id": "day-29",
+    "day": 29,
+    "bonus": false,
+    "title": "Команда исследований коллективно выступали на конференции",
+    "titleBox": {
+      "x": 399,
+      "y": 157,
+      "width": 667,
+      "height": 62
+    },
+    "titleParts": [
+      {
+        "text": "Команда исследований коллективно выступали на конференции",
+        "size": 32
+      }
+    ],
+    "sourceNode": "1261:59177",
+    "media": [
+      {
+        "x": 475,
+        "y": 314.704,
+        "width": 309,
+        "height": 549,
+        "rotate": -10.197,
+        "radius": 20,
+        "sourceNode": "1261:61636",
+        "alt": "Команда исследований коллективно выступали на конференции — кадр 1",
+        "src": "./assets/events/day-29-01.webp"
+      },
+      {
+        "x": 898.898,
+        "y": 267,
+        "width": 381.643,
+        "height": 508.858,
+        "rotate": 14.441,
+        "radius": 20,
+        "sourceNode": "1261:61631",
+        "alt": "Команда исследований коллективно выступали на конференции — кадр 2",
+        "src": "./assets/events/day-29-02.webp"
+      },
+      {
+        "x": 615,
+        "y": 626,
+        "width": 332,
+        "height": 332,
+        "rotate": 0,
+        "radius": 400,
+        "sourceNode": "1261:61638",
+        "alt": "Команда исследований коллективно выступали на конференции — кадр 3",
+        "video": "./assets/events/day-29-03.mp4",
+        "src": "./assets/events/day-29-03-poster.webp",
+        "audio": false
+      },
+      {
+        "x": 168,
+        "y": 583.51,
+        "width": 301.724,
+        "height": 402.299,
+        "rotate": -21.485,
+        "radius": 20,
+        "sourceNode": "1261:61637",
+        "alt": "Команда исследований коллективно выступали на конференции — кадр 4",
+        "src": "./assets/events/day-29-04.webp"
+      },
+      {
+        "x": 1069,
+        "y": 283,
+        "width": 343,
+        "height": 343,
+        "rotate": 0,
+        "radius": 480,
+        "sourceNode": "1261:61640",
+        "alt": "Команда исследований коллективно выступали на конференции — кадр 5",
+        "video": "./assets/events/day-29-05.mp4",
+        "src": "./assets/events/day-29-05-poster.webp",
+        "audio": false
+      }
+    ]
+  },
+  "day-30": {
+    "id": "day-30",
+    "day": 30,
+    "bonus": false,
+    "title": "Лучший Новый год в приложении \nсделала Варя",
+    "titleBox": {
+      "x": 399,
+      "y": 157,
+      "width": 667,
+      "height": 62
+    },
+    "titleParts": [
+      {
+        "text": "Лучший Новый год в приложении \nсделала Варя",
+        "size": 32
+      }
+    ],
+    "sourceNode": "1261:59996",
+    "media": [
+      {
+        "x": 54,
+        "y": 437.295,
+        "width": 523,
+        "height": 400,
+        "rotate": -18.771,
+        "radius": 20,
+        "sourceNode": "1261:61642",
+        "alt": "Лучший Новый год в приложении \nсделала Варя — кадр 1",
+        "src": "./assets/events/day-30-01.webp"
+      },
+      {
+        "x": 1085.762,
+        "y": 375,
+        "width": 257.336,
+        "height": 317.699,
+        "rotate": 26.703,
+        "radius": 20,
+        "sourceNode": "1261:61641",
+        "alt": "Лучший Новый год в приложении \nсделала Варя — кадр 2",
+        "src": "./assets/events/day-30-02.webp"
+      },
+      {
+        "x": 511,
+        "y": 300,
+        "width": 490,
+        "height": 489,
+        "rotate": 0,
+        "radius": 719,
+        "sourceNode": "1261:61644",
+        "alt": "Лучший Новый год в приложении \nсделала Варя — кадр 3",
+        "src": "./assets/events/day-30-03.webp",
+        "crop": {
+          "height": 178.03,
+          "width": 100,
+          "top": -10.71,
+          "left": 0
+        }
+      }
+    ]
+  },
+  "day-31": {
+    "id": "day-31",
+    "day": 31,
+    "bonus": false,
+    "title": "С новым годом тебя друг!\nОтрубай компуктер, пора есть салатиксы",
+    "titleBox": {
+      "x": 393,
+      "y": 469,
+      "width": 667,
+      "height": 76
+    },
+    "titleParts": [
+      {
+        "text": "С новым годом тебя друг!\nОтрубай компуктер, пора есть салатиксы",
+        "size": 32
+      }
+    ],
+    "sourceNode": "1261:60815",
+    "media": [],
+    "textOnly": true,
+    "titleParagraphs": [
+      {
+        "runs": [
+          {
+            "text": "С новым годом тебя друг!",
+            "size": 32
+          }
+        ],
+        "spacing": 14
+      },
+      {
+        "runs": [
+          {
+            "text": "Отрубай компуктер, пора есть салатиксы",
+            "size": 32
+          }
+        ],
+        "spacing": 14
+      }
+    ]
   }
 });
 
@@ -1899,5 +2431,5 @@ export const ornaments = Object.freeze(Array.from({ length: calendarConfig.days 
 }).flat());
 
 export const events = Object.freeze(Object.fromEntries(
-  Object.values(eventContent).filter(event => !event.bonus && event.media.length).map(event => [event.day, event])
+  Object.values(eventContent).filter(event => !event.bonus && (event.media.length || event.textOnly)).map(event => [event.day, event])
 ));

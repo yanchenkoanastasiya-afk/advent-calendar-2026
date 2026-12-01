@@ -29,6 +29,7 @@ function element(tag, className, text) {
   return el;
 }
 $('event-decorations').append(document.querySelector('.garland').cloneNode(true));
+$('bonus-count').textContent = `И ${ornaments.filter(item => item.bonus).length} золотых сюрпризов`;
 
 ornaments.forEach((item, index) => {
   const button = element('button', `ornament${item.bonus ? ' ornament-bonus' : ''}`);
@@ -152,7 +153,21 @@ function renderEvent(id) {
   $('event-date').textContent = `${event.bonus ? 'Бонус · ' : ''}${event.day} декабря`;
   const title = $('event-title');
   title.replaceChildren();
-  for (const part of event.titleParts) title.append(element('span', part.size < 32 ? 'title-note' : '', part.text));
+  if (event.titleParagraphs) {
+    for (const [index, paragraph] of event.titleParagraphs.entries()) {
+      const block = element('span', 'title-paragraph');
+      if (index) block.style.marginTop = `${paragraph.spacing / 32}em`;
+      for (const part of paragraph.runs) {
+        const run = element('span', '', part.text);
+        run.style.fontSize = `${part.size / 32}em`;
+        run.style.lineHeight = `${31 / part.size}`;
+        block.append(run);
+      }
+      title.append(block);
+    }
+  } else {
+    for (const part of event.titleParts) title.append(element('span', part.size < 32 ? 'title-note' : '', part.text));
+  }
   Object.assign(title.style, {
     left: `${event.titleBox.x / 1512 * 100}%`, top: `${event.titleBox.y / 982 * 100}%`,
     width: `${event.titleBox.width / 1512 * 100}%`,

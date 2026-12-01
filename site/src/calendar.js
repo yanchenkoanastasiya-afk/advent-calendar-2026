@@ -41,7 +41,7 @@ export function availableDays(options) {
 export function eventState(id, { now = new Date(), preview = false, simulatedDate = null } = {}) {
   const ornament = ornaments.find(item => item.id === id);
   if (!ornament) return 'invalid';
-  const hasContent = Boolean(eventContent[id]?.media.length);
+  const hasContent = Boolean(eventContent[id]?.media.length || eventContent[id]?.textOnly);
   if (preview && hasContent) return 'ready';
   if ((simulatedDate ?? dateKey(now)) < releaseDate(ornament.day)) return 'locked';
   return hasContent ? 'ready' : 'pending';
@@ -54,6 +54,6 @@ export function availableEvents(options) {
 export function readOpened(storage, key) {
   try {
     const value = JSON.parse(storage.getItem(key) ?? '[]');
-    return new Set(Array.isArray(value) ? value.filter(id => typeof id === 'string' && eventContent[id]?.media.length) : []);
+    return new Set(Array.isArray(value) ? value.filter(id => typeof id === 'string' && (eventContent[id]?.media.length || eventContent[id]?.textOnly)) : []);
   } catch { return new Set(); }
 }
