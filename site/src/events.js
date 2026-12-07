@@ -207,7 +207,7 @@ export const eventContent = Object.freeze({
         "x": 489.333,
         "y": 300,
         "width": 533.333,
-        "height": 550.0,
+        "height": 550,
         "rotate": 0,
         "radius": 20,
         "sourceNode": null,
@@ -1057,26 +1057,43 @@ export const eventContent = Object.freeze({
         "src": "./assets/events/day-14-01.webp"
       },
       {
-        "x": 428,
-        "y": 274,
-        "width": 655,
-        "height": 491,
-        "rotate": 0,
+        "x": 48,
+        "y": 338.7,
+        "width": 450.667,
+        "height": 600.889,
+        "rotate": -16.461,
         "radius": 20,
-        "sourceNode": "1240:37567",
+        "sourceNode": "1240:37566",
         "alt": "Лея и Коля — покорители ПИМа — кадр 2",
         "src": "./assets/events/day-14-02.webp"
       },
       {
-        "x": 80.945,
-        "y": 358.014,
-        "width": 450.667,
-        "height": 600.889,
-        "rotate": -12.719,
-        "radius": 20,
-        "sourceNode": "1240:37566",
+        "x": 426,
+        "y": 339,
+        "width": 386,
+        "height": 395,
+        "rotate": 0,
+        "radius": 332,
+        "sourceNode": "1280:60182",
         "alt": "Лея и Коля — покорители ПИМа — кадр 3",
         "src": "./assets/events/day-14-03.webp"
+      },
+      {
+        "x": 690,
+        "y": 339,
+        "width": 395,
+        "height": 395,
+        "rotate": 0,
+        "radius": 248.5,
+        "sourceNode": "1280:60183",
+        "alt": "Лея и Коля — покорители ПИМа — кадр 4",
+        "src": "./assets/events/day-14-04.webp",
+        "crop": {
+          "height": 257.55,
+          "width": 171.63,
+          "top": -92.56,
+          "left": -40.68
+        }
       }
     ]
   },
@@ -1891,7 +1908,8 @@ export const eventContent = Object.freeze({
         "alt": "Саша вернулась из декрета.\nМы скучали — кадр 1",
         "src": "./assets/events/bonus-23-01.webp"
       }
-    ]
+    ],
+    "effect": "pacifiers"
   },
   "day-24": {
     "id": "day-24",
@@ -2131,44 +2149,7 @@ export const eventContent = Object.freeze({
         "src": "./assets/events/day-26-02.webp"
       }
     ],
-    "decorations": [
-      {
-        "x": 1433.918,
-        "y": 280,
-        "width": 393.322,
-        "height": 638.765,
-        "sourceNode": "1249:55054",
-        "motion": "peek-right",
-        "matrix": [
-          -0.9659258127212524,
-          0.258819043636322,
-          0.258819043636322,
-          0.9659258127212524
-        ],
-        "src": "./assets/events/day-26-decoration-01.webp",
-        "crop": {
-          "height": 100,
-          "width": 162.4,
-          "top": 0,
-          "left": -62.25
-        }
-      },
-      {
-        "x": 466,
-        "y": 562,
-        "width": 594,
-        "height": 594,
-        "sourceNode": "1252:55056",
-        "motion": "peek-bottom",
-        "matrix": [
-          -1,
-          0,
-          0,
-          1
-        ],
-        "src": "./assets/events/day-26-decoration-02.webp"
-      }
-    ]
+    "effect": "coins"
   },
   "day-27": {
     "id": "day-27",
@@ -2206,37 +2187,85 @@ export const eventContent = Object.freeze({
           "left": -98.62
         }
       }
-    ]
+    ],
+    "effect": "drinks"
   },
   "day-28": {
     "id": "day-28",
     "day": 28,
     "bonus": false,
-    "title": "Мы узнали с чего начинал самый сильный аналитический котёнок...",
+    "title": "Здесь могла быть реклама\nно Марина и Саша не знали что и тут можно что-то продать...",
     "titleBox": {
       "x": 399,
-      "y": 157,
+      "y": 493,
       "width": 667,
-      "height": 62
+      "height": 107
     },
     "titleParts": [
       {
-        "text": "Мы узнали с чего начинал самый сильный аналитический котёнок...",
+        "text": "Здесь могла быть реклама\nно Марина и Саша не знали что и тут можно что-то продать...",
         "size": 32
       }
     ],
     "sourceNode": "1261:58353",
-    "media": [
+    "media": [],
+    "textOnly": true,
+    "titleParagraphs": [
       {
-        "x": 511,
-        "y": 300,
-        "width": 463,
-        "height": 463,
-        "rotate": 0,
-        "radius": 575,
-        "sourceNode": "1261:61630",
-        "alt": "Мы узнали с чего начинал самый сильный аналитический котёнок... — кадр 1",
-        "src": "./assets/events/day-28-01.webp"
+        "spacing": 0,
+        "runs": [
+          {
+            "text": "Здесь могла быть реклама",
+            "size": 32
+          }
+        ]
+      },
+      {
+        "spacing": 14,
+        "runs": [
+          {
+            "text": "но Марина и Саша не знали что и тут можно что-то продать...",
+            "size": 32
+          }
+        ]
+      }
+    ],
+    "decorations": [
+      {
+        "x": 1433.918,
+        "y": 237,
+        "width": 393.322,
+        "height": 638.765,
+        "sourceNode": "1249:55054",
+        "motion": "pop-right",
+        "matrix": [
+          -0.9659258127212524,
+          0.258819043636322,
+          0.258819043636322,
+          0.9659258127212524
+        ],
+        "src": "./assets/events/day-28-decoration-01.webp",
+        "crop": {
+          "height": 100,
+          "width": 162.4,
+          "top": 0,
+          "left": -62.25
+        }
+      },
+      {
+        "x": 534,
+        "y": 558,
+        "width": 594,
+        "height": 594,
+        "sourceNode": "1252:55056",
+        "motion": "pop-bottom",
+        "matrix": [
+          -1,
+          0,
+          0,
+          1
+        ],
+        "src": "./assets/events/day-28-decoration-02.webp"
       }
     ]
   },

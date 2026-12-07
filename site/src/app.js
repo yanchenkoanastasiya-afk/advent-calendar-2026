@@ -19,6 +19,9 @@ let mediaPaused = reducedMotion.matches;
 let soundEnabled = true;
 let opened = readOpened({ getItem: key => localStorage.getItem(key) }, storageKey());
 let previousDate = '';
+let effectPlayer = null;
+let effectHost = null;
+let effectVersion = 0;
 
 function storageKey() { return `lavka-advent:${calendarConfig.year}:v2:${options.preview ? 'preview' : 'calendar'}`; }
 function stateOptions() { return { ...options, now: new Date() }; }
@@ -136,6 +139,11 @@ function selectEvent(id, trigger) {
   entranceTimer = setTimeout(() => dialog.classList.remove('is-entering'), 1450);
 }
 function disposeMedia() {
+  effectVersion++;
+  effectPlayer?.dispose();
+  effectPlayer = null;
+  effectHost?.remove();
+  effectHost = null;
   for (const video of dialog.querySelectorAll('video')) {
     video.pause();
     video.removeAttribute('src');
@@ -148,6 +156,7 @@ function renderEvent(id) {
   const event = eventContent[id];
   disposeMedia();
   $('event-panel').dataset.event = id;
+  $('event-panel').dataset.effect = event.effect ?? '';
   $('event-panel').classList.toggle('is-bonus', event.bonus);
   $('event-panel').classList.toggle('has-peekers', Boolean(event.decorations?.length));
   $('event-date').textContent = `${event.bonus ? 'Бонус · ' : ''}${event.day} декабря`;
@@ -218,6 +227,7 @@ function renderEvent(id) {
     $('event-media').append(figure);
   });
   renderPeekers(event.decorations ?? []);
+  renderEffect(event.effect);
   updatePlaybackControls();
   if (!mediaPaused) playVideos();
   opened.add(id);
@@ -229,6 +239,25 @@ function renderEvent(id) {
   $('next-event').disabled = index >= ids.length - 1;
   $('event-counter').textContent = `${index + 1} из ${ids.length}`;
   dialog.scrollTop = 0;
+}
+function renderEffect(kind) {
+  if (!kind) return;
+  const version = effectVersion;
+  const host = element('div', 'event-effects');
+  host.dataset.effect = kind;
+  host.setAttribute('aria-hidden', 'true');
+  $('event-panel').append(host);
+  effectHost = host;
+  // Load the 3D engine only when one of the decorated future cards is opened.
+  import('./effects.js').then(({ createCardEffect }) => {
+    if (version !== effectVersion || !host.isConnected || !dialog.open) return;
+    effectPlayer = createCardEffect(host, kind, mediaPaused || document.hidden);
+    updatePlaybackControls();
+  }).catch(error => {
+    if (version !== effectVersion) return;
+    console.warn('Не удалось загрузить декоративную анимацию.', error);
+    host.remove(); effectHost = null; updatePlaybackControls();
+  });
 }
 function renderPeekers(decorations) {
   for (const item of decorations) {
@@ -268,12 +297,14 @@ async function playVideos() {
 function updatePlaybackControls() {
   const videos = [...dialog.querySelectorAll('video')];
   const hasPeekers = Boolean($('event-peekers').childElementCount);
+  const hasAnimation = hasPeekers || Boolean(effectHost);
   $('event-peekers').classList.toggle('is-paused', mediaPaused || document.hidden);
-  $('pause-media').hidden = !videos.length && !hasPeekers;
+  effectPlayer?.setPaused(mediaPaused || document.hidden);
+  $('pause-media').hidden = !videos.length && !hasAnimation;
   $('sound-media').hidden = !videos.some(video => video.dataset.audio === 'true');
-  $('pause-media').textContent = mediaPaused ? (hasPeekers ? 'Продолжить' : 'Смотреть') : 'Пауза';
+  $('pause-media').textContent = mediaPaused ? (hasAnimation ? 'Продолжить' : 'Смотреть') : 'Пауза';
   $('pause-media').setAttribute('aria-pressed', String(mediaPaused));
-  $('pause-media').setAttribute('aria-label', `${mediaPaused ? 'Продолжить' : 'Приостановить'} ${hasPeekers ? 'анимацию' : 'видео'}`);
+  $('pause-media').setAttribute('aria-label', `${mediaPaused ? 'Продолжить' : 'Приостановить'} ${hasAnimation ? 'анимацию' : 'видео'}`);
   $('sound-media').textContent = soundEnabled ? 'Со звуком' : 'Включить звук';
   $('sound-media').setAttribute('aria-pressed', String(soundEnabled));
   $('sound-media').setAttribute('aria-label', soundEnabled ? 'Выключить звук видео' : 'Включить звук видео');
@@ -281,6 +312,7 @@ function updatePlaybackControls() {
 function closeEvent() {
   if (!dialog.open || closing) return;
   closing = true;
+  effectPlayer?.setPaused(true);
   for (const video of dialog.querySelectorAll('video')) video.pause();
   dialog.classList.remove('is-entering');
   dialog.classList.add('is-closing');
