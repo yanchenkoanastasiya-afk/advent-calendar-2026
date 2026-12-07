@@ -2171,11 +2171,11 @@ export const eventContent = Object.freeze({
     "sourceNode": "1261:57529",
     "media": [
       {
-        "x": 449,
-        "y": 383,
+        "x": 251,
+        "y": 491.344,
         "width": 613,
         "height": 349,
-        "rotate": 0,
+        "rotate": -14.68,
         "radius": 20,
         "sourceNode": "1261:58348",
         "alt": "Арина всем наливает — кадр 1",
@@ -2186,9 +2186,27 @@ export const eventContent = Object.freeze({
           "top": -103.23,
           "left": -98.62
         }
+      },
+      {
+        "x": 830.352,
+        "y": 290.375,
+        "width": 496.343,
+        "height": 488.716,
+        "rotate": 9.319,
+        "radius": 244.3579864501953,
+        "sourceNode": "1281:64404",
+        "alt": "Арина всем наливает — кадр 2",
+        "video": "./assets/events/day-27-02.mp4",
+        "src": "./assets/events/day-27-02-poster.webp",
+        "audio": false,
+        "crop": {
+          "width": 100.0,
+          "height": 225.69008,
+          "left": 0.0,
+          "top": -69.28424
+        }
       }
-    ],
-    "effect": "drinks"
+    ]
   },
   "day-28": {
     "id": "day-28",
@@ -2369,28 +2387,6 @@ export const eventContent = Object.freeze({
     "sourceNode": "1261:59996",
     "media": [
       {
-        "x": 54,
-        "y": 437.295,
-        "width": 523,
-        "height": 400,
-        "rotate": -18.771,
-        "radius": 20,
-        "sourceNode": "1261:61642",
-        "alt": "Лучший Новый год в приложении \nсделала Варя — кадр 1",
-        "src": "./assets/events/day-30-01.webp"
-      },
-      {
-        "x": 1085.762,
-        "y": 375,
-        "width": 257.336,
-        "height": 317.699,
-        "rotate": 26.703,
-        "radius": 20,
-        "sourceNode": "1261:61641",
-        "alt": "Лучший Новый год в приложении \nсделала Варя — кадр 2",
-        "src": "./assets/events/day-30-02.webp"
-      },
-      {
         "x": 511,
         "y": 300,
         "width": 490,
@@ -2398,14 +2394,50 @@ export const eventContent = Object.freeze({
         "rotate": 0,
         "radius": 719,
         "sourceNode": "1261:61644",
-        "alt": "Лучший Новый год в приложении \nсделала Варя — кадр 3",
-        "src": "./assets/events/day-30-03.webp",
+        "alt": "Лучший Новый год в приложении \nсделала Варя — кадр 1",
+        "src": "./assets/events/day-30-01.webp",
         "crop": {
           "height": 178.03,
           "width": 100,
           "top": -10.71,
           "left": 0
         }
+      },
+      {
+        "x": 59,
+        "y": 196.0,
+        "width": 561.965,
+        "height": 786.0,
+        "rotate": 0,
+        "radius": 0,
+        "sourceNode": "1281:63498",
+        "alt": "Лучший Новый год в приложении \nсделала Варя — кадр 2",
+        "artwork": true,
+        "src": "./assets/events/day-30-02.webp"
+      },
+      {
+        "x": 847,
+        "y": 0,
+        "width": 658.688,
+        "height": 982,
+        "rotate": 0,
+        "radius": 0,
+        "sourceNode": "1281:63752",
+        "alt": "Лучший Новый год в приложении \nсделала Варя — кадр 3",
+        "artwork": true,
+        "src": "./assets/events/day-30-03.webp"
+      },
+      {
+        "x": 996.998,
+        "y": 306,
+        "width": 515.002,
+        "height": 676,
+        "rotate": 0,
+        "radius": 0,
+        "sourceNode": "1281:62201",
+        "alt": "Лучший Новый год в приложении \nсделала Варя — кадр 4",
+        "artwork": true,
+        "src": "./assets/events/day-30-04.webp"
       }
     ]
   },

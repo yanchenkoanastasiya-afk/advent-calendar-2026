@@ -184,6 +184,7 @@ function renderEvent(id) {
   $('event-media').dataset.count = event.media.length;
   event.media.forEach((item, index) => {
     const figure = element('figure', 'event-photo');
+    figure.classList.toggle('is-artwork', Boolean(item.artwork));
     // Figma's fractional dimensions can differ from twice the radius by a rounding error.
     figure.classList.toggle('is-round', item.radius >= Math.min(item.width, item.height) / 2 - 0.01);
     figure.dataset.slot = index;
