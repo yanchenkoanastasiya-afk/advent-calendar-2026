@@ -1,5 +1,5 @@
 import { calendarConfig, eventContent, ornaments } from './events.js';
-import { availableEvents, dateKey, eventState, previewOptions, readOpened, releaseDate } from './calendar.js';
+import { availableEvents, dateKey, eventState, initialEventId, previewOptions, readOpened, releaseDate } from './calendar.js';
 
 const $ = id => document.getElementById(id);
 const options = previewOptions(location.hostname, location.search);
@@ -386,10 +386,15 @@ $('reset-opened').addEventListener('click', () => {
   scroller.scrollTo({ left: 0, behavior: 'instant' });
   showToast('Все шарики снова как новые');
 });
-function centerEvent(id) {
+function centerEvent(id, behavior = reducedMotion.matches ? 'instant' : 'smooth') {
   const button = buttons.get(id);
   scroller.scrollTo({ left: button.offsetLeft - (scroller.clientWidth - button.clientWidth) / 2,
-    behavior: reducedMotion.matches ? 'instant' : 'smooth' });
+    behavior });
+}
+function centerInitialEvent() {
+  if (dialog.open) return;
+  centerEvent(initialEventId(opened, stateOptions()), 'instant');
+  updateScroll();
 }
 function scrollByPage(direction) {
   scroller.scrollBy({ left: direction * Math.max(200, scroller.clientWidth * .7),
@@ -451,6 +456,8 @@ function resize() {
   updateScroll();
 }
 window.addEventListener('resize', resize, { passive: true });
+// Reapply after browser scroll restoration, including a return from the back/forward cache.
+window.addEventListener('pageshow', centerInitialEvent);
 window.addEventListener('focus', updateDays);
 window.addEventListener('storage', () => {
   opened = readOpened({ getItem: key => localStorage.getItem(key) }, storageKey());
@@ -471,3 +478,4 @@ reducedMotion.addEventListener('change', () => {
 });
 updateDays();
 resize();
+centerInitialEvent();

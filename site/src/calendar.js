@@ -51,6 +51,16 @@ export function availableEvents(options) {
   return ornaments.filter(item => eventState(item.id, options) === 'ready').map(item => item.id);
 }
 
+export function initialEventId(opened = new Set(), { now = new Date(), simulatedDate = null } = {}) {
+  const today = simulatedDate ?? dateKey(now);
+  // Preview unlocks future stories, but the starting position still follows the date.
+  const ready = ornaments.filter(item => eventState(item.id, { simulatedDate: today }) === 'ready');
+  const current = ornaments.find(item => !item.bonus && releaseDate(item.day) === today);
+  if (current && !opened.has(current.id) && ready.includes(current)) return current.id;
+  return ready.findLast(item => !opened.has(item.id))?.id
+    ?? current?.id ?? ready.at(-1)?.id ?? ornaments[0].id;
+}
+
 export function readOpened(storage, key) {
   try {
     const value = JSON.parse(storage.getItem(key) ?? '[]');
