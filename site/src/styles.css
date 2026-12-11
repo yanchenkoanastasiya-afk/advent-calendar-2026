@@ -109,6 +109,7 @@ h1 { font-size: 32px; line-height: 31px; letter-spacing: .32px; margin-top: 73px
 .event-layout { position: absolute; inset: 0; }
 .event-title { position: absolute; margin: 0; z-index: 16; text-align: center; font-size: 2.1164cqw; line-height: .96875; letter-spacing: .01em; white-space: pre-line; }
 .event-title > span { display: block; }
+.event-panel[data-event='day-17'] .title-paragraph > span { display: block; letter-spacing: .01em; }
 .event-title .title-note { font-size: .4375em; line-height: 1.4; margin-top: 7px; font-family: 'YS Text', Arial, sans-serif; font-weight: 500; }
 .event-photo { margin: 0; position: absolute; transform-origin: top left; transform: rotate(var(--photo-rotate)); border-radius: var(--photo-radius); }
 .photo-clip { position: relative; width: 100%; height: 100%; overflow: hidden; border-radius: inherit; background: #ffffff06; }
@@ -209,6 +210,7 @@ h1 { font-size: 32px; line-height: 31px; letter-spacing: .32px; margin-top: 73px
   .event-layout { position: relative; padding: 106px 24px 112px; }
   .event-title { position: relative; left: auto !important; top: auto !important; width: 100% !important; font-size: clamp(24px, 6.4vw, 32px); line-height: 1.05; margin: 0 auto 40px; }
   .event-title .title-note { font-size: 14px; line-height: 19px; margin-top: 12px; }
+  .event-panel[data-event='day-17'] .title-paragraph:last-child > span { font-size: 14px !important; line-height: 19px !important; }
   .event-media { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px 16px; align-items: center; }
   .event-photo { position: relative; left: auto !important; top: auto !important; width: 100% !important; height: auto !important; aspect-ratio: var(--photo-ratio); border-radius: 12px; transform-origin: center; transform: rotate(var(--mobile-rotate)); }
   .event-photo.is-round { border-radius: 50%; }

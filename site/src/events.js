@@ -938,6 +938,66 @@ export const eventContent = Object.freeze({
       }
     ]
   },
+  "bonus-12": {
+    "id": "bonus-12",
+    "day": 12,
+    "bonus": true,
+    "title": "Лера — большая артистка",
+    "titleBox": {
+      "x": 480,
+      "y": 157,
+      "width": 553,
+      "height": 31
+    },
+    "titleParts": [
+      {
+        "text": "Лера — большая артистка",
+        "size": 32
+      }
+    ],
+    "sourceNode": "1325:61475",
+    "media": [
+      {
+        "x": 977.873,
+        "y": 210,
+        "width": 365,
+        "height": 649,
+        "rotate": 19.335,
+        "radius": 48,
+        "sourceNode": "1325:62292",
+        "alt": "Лера — большая артистка — кадр 1",
+        "src": "./assets/events/bonus-12-01.webp"
+      },
+      {
+        "x": 210,
+        "y": 300.043,
+        "width": 365,
+        "height": 649,
+        "rotate": -14.282,
+        "radius": 48,
+        "sourceNode": "1325:62294",
+        "alt": "Лера — большая артистка — кадр 2",
+        "src": "./assets/events/bonus-12-02.webp"
+      },
+      {
+        "x": 534,
+        "y": 350,
+        "width": 444,
+        "height": 438,
+        "rotate": 0,
+        "radius": 720,
+        "sourceNode": "1325:62291",
+        "alt": "Лера — большая артистка — кадр 3",
+        "src": "./assets/events/bonus-12-03.webp",
+        "crop": {
+          "height": 180.15,
+          "width": 100,
+          "top": -40.07,
+          "left": 0
+        }
+      }
+    ]
+  },
   "day-13": {
     "id": "day-13",
     "day": 13,
@@ -1265,7 +1325,7 @@ export const eventContent = Object.freeze({
     "id": "day-17",
     "day": 17,
     "bonus": false,
-    "title": "Лера стала босси!!",
+    "title": "Лера стала промо-босси!!",
     "titleBox": {
       "x": 480,
       "y": 157,
@@ -1274,7 +1334,7 @@ export const eventContent = Object.freeze({
     },
     "titleParts": [
       {
-        "text": "Лера стала босси!!",
+        "text": "Лера стала промо-босси!!",
         "size": 32
       }
     ],
@@ -1288,7 +1348,7 @@ export const eventContent = Object.freeze({
         "rotate": 15.913,
         "radius": 20,
         "sourceNode": "1241:41052",
-        "alt": "Лера стала босси!! — кадр 1",
+        "alt": "Лера стала промо-босси!! — кадр 1",
         "src": "./assets/events/day-17-01.webp"
       },
       {
@@ -1299,7 +1359,7 @@ export const eventContent = Object.freeze({
         "rotate": -11.004,
         "radius": 20,
         "sourceNode": "1241:41053",
-        "alt": "Лера стала босси!! — кадр 2",
+        "alt": "Лера стала промо-босси!! — кадр 2",
         "src": "./assets/events/day-17-02.webp"
       },
       {
@@ -1310,8 +1370,28 @@ export const eventContent = Object.freeze({
         "rotate": 0,
         "radius": 20,
         "sourceNode": "1241:41054",
-        "alt": "Лера стала босси!! — кадр 3",
+        "alt": "Лера стала промо-босси!! — кадр 3",
         "src": "./assets/events/day-17-03.webp"
+      }
+    ],
+    "titleParagraphs": [
+      {
+        "spacing": 0,
+        "runs": [
+          {
+            "text": "Лера стала промо-босси!!",
+            "size": 32
+          }
+        ]
+      },
+      {
+        "spacing": 8,
+        "runs": [
+          {
+            "text": "там вообще не только промо....стала генеральной и верховной",
+            "size": 14
+          }
+        ]
       }
     ]
   },
